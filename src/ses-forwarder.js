@@ -22,6 +22,7 @@ const blockedTags = {
   invoices: true,
   payable: true,
   payables: true,
+  accounts: true,
   accounting: true,
   ap_invoices: true,
   'accounts.payable': true
